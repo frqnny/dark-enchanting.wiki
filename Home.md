@@ -1,5 +1,5 @@
 # Welcome to the Dark Enchanting Wiki!  
-** Our current pages are:**
+**Our current pages are:**
 
 - Hello? What is this 'mod'? What am I doing here?  
 _Basics of the mod, including recipes_
