@@ -3,4 +3,15 @@ You've now used this mod for some time. Hopefully liked it. But you want more...
 Well, I'll give you more. Get ready for... drumroll please... _**the DARK SHRINE**_!!!
 ![https://i.ibb.co/8dPn60g/2021-11-21-20-49-30.png](https://i.ibb.co/8dPn60g/2021-11-21-20-49-30.png)
 
-### Let's go over the Dark Shrine!!
+## Let's go over the Dark Shrine!!  
+There are _two_ rings. Rings are outlined by CRYING OBSIDIAN (yes, in the shrine itself), and will have other blocks like BOOKSHELVES, OBSIDIAN, and the DARK CONDUIT (SEE THE SECOND RING).  
+
+_>> Crying Obsidian? Isn't that very rare?_
+
+Yep. The way you can attempt to get it is through Piglin Bartering, or through finding it in ruined nether portals around the overworld and nether. It's not as hard as it looks, I promise. ;)  
+In the following examples, you will see pic-by-pic steps into how to set up the Dark Shrine. Ooh. Scary. _Glass not required, use any block you want, really._
+
+### THE FIRST RING
+This one is pretty darn simple. Start with your Dark Enchanter. 
+![https://ibb.co/vJmwrPB](https://ibb.co/vJmwrPB)  
+
