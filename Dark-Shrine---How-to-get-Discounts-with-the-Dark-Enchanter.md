@@ -22,4 +22,22 @@ You can check if you did the crying obsidian correctly by checking the GUI. Disc
 Now, build a 1-block high wall of bookshelves on top of the crying obsidian, leaving only one block open for an entrance. 
 ![https://i.ibb.co/L90hwK3/2021-11-21-21-50-33.png](https://i.ibb.co/L90hwK3/2021-11-21-21-50-33.png)  
 
-Perfect, the first ring is done. This will only give you **20% Discount**.
+Perfect, the first ring is done. This will only give you **20% Discount**. If that's enough for you (like most other normal people) you can probably stop here.
+
+### THE SECOND RING
+Oh, hard worker are you? Don't worry, this one will keep you entertained.  
+
+Begin with another ring of Crying Obsidian one block from the original one. 
+![https://i.ibb.co/QPpwrSC/2021-11-21-21-54-42.png](https://i.ibb.co/QPpwrSC/2021-11-21-21-54-42.png)  
+A second star should now appear in the GUI, telling you that this ring is now active. 
+
+**DARK CONDUIT TOWERS**
+This is the next step. Build 5-block high obsidian towers at each corner of the second shrine, and place 4 Dark Conduits at the top of each tower. USE REI FOR RECIPES!!  Check the GUI for the third star to appear to assure you did it correctly. 
+What does this do, you may ask? Simple. It conducts, uh, dark energy, to... the bookshelves, I think. To be honest, it's more up to you. 
+![https://i.ibb.co/pjvc2Cm/2021-11-21-22-01-22.png](https://i.ibb.co/pjvc2Cm/2021-11-21-22-01-22.png)  
+
+Finally, place **30 Bookshelves** in any random pattern. I did it in this pattern because I thought it looked cool.
+![https://i.ibb.co/pjvc2Cm/2021-11-21-22-01-22.png](https://i.ibb.co/pjvc2Cm/2021-11-21-22-01-22.png)  
+
+
+That's it! If you have any questions, ask on our discord and report all bugs!
