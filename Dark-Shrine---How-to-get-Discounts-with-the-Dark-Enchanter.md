@@ -13,5 +13,5 @@ In the following examples, you will see pic-by-pic steps into how to set up the 
 
 ### THE FIRST RING
 This one is pretty darn simple. Start with your Dark Enchanter. 
-![https://ibb.co/vJmwrPB](https://ibb.co/vJmwrPB)  
+![https://i.ibb.co/sFQmDwP/2021-11-21-21-45-15.png](https://i.ibb.co/sFQmDwP/2021-11-21-21-45-15.png)
 
