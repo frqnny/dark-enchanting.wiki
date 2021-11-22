@@ -19,4 +19,7 @@ Then, one block from the Dark Enchanter, build a ring of Crying Obsidian.
 ![https://i.ibb.co/0hJSxk2/2021-11-21-21-47-47.png](https://i.ibb.co/0hJSxk2/2021-11-21-21-47-47.png)  
 You can check if you did the crying obsidian correctly by checking the GUI. Discounting should now have a star symbol.
 
-Now, build a 1-block high wall of bookshelves on top of the 
+Now, build a 1-block high wall of bookshelves on top of the crying obsidian, leaving only one block open for an entrance. 
+![https://i.ibb.co/L90hwK3/2021-11-21-21-50-33.png](https://i.ibb.co/L90hwK3/2021-11-21-21-50-33.png)  
+
+Perfect, the first ring is done. This will only give you **20% Discount**.
