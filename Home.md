@@ -10,5 +10,5 @@ _Advanced discounting requires a powerful shrine, detailed here_
 
 
 Please Contact Us At:
-Discord - [https://discord.gg/uvqTeQzQXK](https://discord.gg/uvqTeQzQXK)
+Discord - [https://discord.gg/uvqTeQzQXK](https://discord.gg/uvqTeQzQXK)  
 CurseForge - [https://www.curseforge.com/minecraft/mc-mods/dark-enchanting](https://www.curseforge.com/minecraft/mc-mods/dark-enchanting)
