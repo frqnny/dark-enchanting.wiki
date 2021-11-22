@@ -1,2 +1,7 @@
-Welcome to the dark-enchanting wiki! This is A WIP thing that will come out and be worked on when this mod is released and updated.
-Currently, we are targeting a 1.15-snapshot release sometime in October. 
+Welcome to the Dark Enchanting Wiki? Our current pages are:
+
+- Crafting the Dark Enchanter
+
+- Dark Shrine - How to get Discounts with the Dark Enchanter
+
+- Future Plans And YOU <3
