@@ -37,7 +37,6 @@ What does this do, you may ask? Simple. It conducts, uh, dark energy, to... the 
 ![https://i.ibb.co/pjvc2Cm/2021-11-21-22-01-22.png](https://i.ibb.co/pjvc2Cm/2021-11-21-22-01-22.png)  
 
 Finally, place **30 Bookshelves** in any random pattern. I did it in this pattern because I thought it looked cool.
-![https://i.ibb.co/pjvc2Cm/2021-11-21-22-01-22.png](https://i.ibb.co/pjvc2Cm/2021-11-21-22-01-22.png)  
-
+![https://i.ibb.co/PMmB4yS/2021-11-21-22-04-41.png](https://i.ibb.co/PMmB4yS/2021-11-21-22-04-41.png)
 
 That's it! If you have any questions, ask on our discord and report all bugs!
