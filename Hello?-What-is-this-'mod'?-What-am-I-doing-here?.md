@@ -7,7 +7,7 @@ First, acquire the resources necessary and craft the **Dark Enchanter** _(PS: Us
 
 You may also acquire a **Table Upgrade** using the same recipe without the Enchanting Table. Right-click a vanilla enchanting table to turn it into its sinister, darker variant.  
 
-_Cool, now what?_
+_>> Cool, now what?_
 
 On the GUI, you will see several important numbers. First, some basics. The Dark Enchanter calculates experience costs based on single XP points. This is because not all levels are worth the same. Imagine trying to go from Level 2 to 5 vs Level 64 to 65. The gap in difficulty is very large, so it is better to use experience points themselves to balance your gameplay. Next, there are two operations the table produces. It can repair and enchant your item, as its corresponding R and E will suggest. It will show you whether you can receive/pay XP from the transaction as well.  
 
