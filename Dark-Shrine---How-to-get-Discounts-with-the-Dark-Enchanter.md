@@ -13,5 +13,10 @@ In the following examples, you will see pic-by-pic steps into how to set up the 
 
 ### THE FIRST RING
 This one is pretty darn simple. Start with your Dark Enchanter. 
-![https://i.ibb.co/sFQmDwP/2021-11-21-21-45-15.png](https://i.ibb.co/sFQmDwP/2021-11-21-21-45-15.png)
+![https://i.ibb.co/sFQmDwP/2021-11-21-21-45-15.png](https://i.ibb.co/sFQmDwP/2021-11-21-21-45-15.png)  
 
+Then, one block from the Dark Enchanter, build a ring of Crying Obsidian. 
+![https://i.ibb.co/0hJSxk2/2021-11-21-21-47-47.png](https://i.ibb.co/0hJSxk2/2021-11-21-21-47-47.png)  
+You can check if you did the crying obsidian correctly by checking the GUI. Discounting should now have a star symbol.
+
+Now, build a 1-block high wall of bookshelves on top of the 
