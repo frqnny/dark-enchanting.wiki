@@ -31,7 +31,7 @@ Begin with another ring of Crying Obsidian one block from the original one.
 ![https://i.ibb.co/QPpwrSC/2021-11-21-21-54-42.png](https://i.ibb.co/QPpwrSC/2021-11-21-21-54-42.png)  
 A second star should now appear in the GUI, telling you that this ring is now active. 
 
-**DARK CONDUIT TOWERS**
+**DARK CONDUIT TOWERS**  
 This is the next step. Build 5-block high obsidian towers at each corner of the second shrine, and place 4 Dark Conduits at the top of each tower. USE REI FOR RECIPES!!  Check the GUI for the third star to appear to assure you did it correctly. 
 What does this do, you may ask? Simple. It conducts, uh, dark energy, to... the bookshelves, I think. To be honest, it's more up to you. 
 ![https://i.ibb.co/pjvc2Cm/2021-11-21-22-01-22.png](https://i.ibb.co/pjvc2Cm/2021-11-21-22-01-22.png)  
