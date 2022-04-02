@@ -8,6 +8,7 @@ _Basics of the mod, including recipes_
 _Advanced discounting requires a powerful shrine, detailed here_
 
 - Modders Only: How to blacklist enchantments from your own mods using tags
+_Self explanatory_
 
 - Future Plans And YOU <3  
 
