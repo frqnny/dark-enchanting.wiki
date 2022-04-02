@@ -7,6 +7,8 @@ _Basics of the mod, including recipes_
 - Dark Shrine - How to get Discounts with the Dark Enchanter  
 _Advanced discounting requires a powerful shrine, detailed here_
 
+- Modders Only: How to blacklist enchantments from your own mods using tags
+
 - Future Plans And YOU <3  
 
 
